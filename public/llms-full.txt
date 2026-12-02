@@ -1,6 +1,6 @@
 # Nitin Murali — AI Product Manager
 
-> AI Product Manager at GoodPower, based in Chicago, IL. Engineer-turned-PM with ~3 years of product experience and a Master's in Artificial Intelligence from the Illinois Institute of Technology. This file is the complete, machine-readable content of Nitin's personal portfolio at https://nitinmurali.vercel.app — every page inlined into one document.
+> AI Product Manager at GoodPower, based in Seattle, WA. Engineer-turned-PM with ~3 years of product experience and a Master's in Artificial Intelligence from the Illinois Institute of Technology. This file is the complete, machine-readable content of Nitin's personal portfolio at https://nitinmurali.vercel.app — every page inlined into one document.
 
 For a shorter, curated index, see https://nitinmurali.vercel.app/llms.txt.
 
@@ -18,8 +18,8 @@ For a shorter, curated index, see https://nitinmurali.vercel.app/llms.txt.
 
 ## Home (/)
 - Name: Nitin Murali
-- Bio: AI Product Manager at GoodPower. Started my career as a Software Engineer.
-- Location: Chicago, IL
+- Bio: I build AI products at GoodPower as both the PM and the engineer.
+- Location: Seattle, WA
 - Primary call to action: "See my projects" → /stuff/coding-explorations
 
 ## Work & experience (/work)

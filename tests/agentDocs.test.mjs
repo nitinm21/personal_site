@@ -81,7 +81,7 @@ test('the homepage summary carries enough prose for a JS-less crawler', () => {
   assert.ok(HOME_SUMMARY_PARAGRAPHS.length >= 3);
   assert.ok(text.length > 500, `summary is only ${text.length} chars`);
   assert.ok(text.includes('Nitin Murali'));
-  assert.ok(text.includes('Chicago'));
+  assert.ok(text.includes('Seattle'));
 });
 
 test('the 404 body points agents back at the discovery files', () => {

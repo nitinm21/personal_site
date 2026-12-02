@@ -39,7 +39,7 @@ export default function HomeHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          AI Product Manager at GoodPower. Started my career as a Software Engineer.
+          I build AI products at GoodPower as both the PM and the engineer.
         </motion.p>
 
         <motion.div
@@ -70,7 +70,7 @@ export default function HomeHero() {
         transition={{ duration: 0.6, delay: 0.6 }}
       >
         <span className={styles.locationIcon} aria-hidden="true">📍</span>
-        Chicago, IL
+        Seattle, WA
       </motion.p>
     </div>
   );

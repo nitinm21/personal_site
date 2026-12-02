@@ -13,7 +13,7 @@ export default function AgentSummary() {
   return (
     <>
       <section className={styles.summary} aria-label="About Nitin Murali">
-        <h2>Nitin Murali - AI product engineer and product manager in Chicago, Illinois</h2>
+        <h2>Nitin Murali - AI product engineer and product manager in Seattle, Washington</h2>
         {HOME_SUMMARY_PARAGRAPHS.map((paragraph) => (
           <p key={paragraph.slice(0, 48)}>{paragraph}</p>
         ))}
