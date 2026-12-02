@@ -5,8 +5,8 @@ import {
   isMobilePhoneUserAgent
 } from '../utils/viewMode.mjs';
 
-test('defaults to coverflow on desktop for coding explorations', () => {
-  assert.equal(getDefaultViewMode('/stuff/coding-explorations', false), 'coverflow');
+test('defaults to coverflow on desktop for projects', () => {
+  assert.equal(getDefaultViewMode('/stuff/projects', false), 'coverflow');
 });
 
 test('defaults to coverflow on desktop for in the wild', () => {
@@ -14,7 +14,7 @@ test('defaults to coverflow on desktop for in the wild', () => {
 });
 
 test('defaults to list on mobile phones for coverflow pages', () => {
-  assert.equal(getDefaultViewMode('/stuff/coding-explorations', true), 'list');
+  assert.equal(getDefaultViewMode('/stuff/projects', true), 'list');
   assert.equal(getDefaultViewMode('/stuff/in-the-wild', true), 'list');
 });
 

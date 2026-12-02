@@ -76,7 +76,7 @@ export const EDUCATION = [
   },
 ];
 
-/** Mirrors app/stuff/coding-explorations/page.tsx. */
+/** Mirrors app/stuff/projects/page.tsx. */
 export const PROJECTS = [
   {
     id: 'inbox-voice',

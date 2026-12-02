@@ -1,6 +1,6 @@
 /** @typedef {'list' | 'coverflow'} ViewMode */
 
-const COVERFLOW_DEFAULT_PATHS = ['/stuff/coding-explorations', '/stuff/in-the-wild'];
+const COVERFLOW_DEFAULT_PATHS = ['/stuff/projects', '/stuff/in-the-wild'];
 const DEFAULT_VIEW_MODE = 'list';
 
 /**

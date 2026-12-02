@@ -19,7 +19,7 @@ Career at a glance: Software Engineer, Institute of Product Leadership (2020–2
 - [TV Setup Demo](https://tv-demo-exa.vercel.app/): Auto-configures a new TV's picture settings instead of making you do it by hand. Code: https://github.com/nitinm21/tv_demo
 - [Chime Savings Account Idea](https://chime-savings-idea.vercel.app/): A concept that visualizes daily interest accrual to nudge more saving. Code: https://github.com/nitinm21/chime_savings_idea
 - [Talk to the OGs with LangChain](https://github.com/nitinm21/langchain1): Chat with Steve Jobs, Kobe Bryant, and Marcus Aurelius at once.
-- [All projects](https://nitinmurali.vercel.app/stuff/coding-explorations): The full coding-explorations gallery.
+- [All projects](https://nitinmurali.vercel.app/stuff/projects): The full projects gallery.
 
 ## Writing
 Essays on product thinking, strategy, and building with AI. Full archive: https://nitinmurali.vercel.app/stuff/blog (posts hosted on https://nitinmurali.substack.com/).

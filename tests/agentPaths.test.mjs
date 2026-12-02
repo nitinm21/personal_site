@@ -21,7 +21,7 @@ test('normalizes trailing slashes', () => {
 test('negotiates HTML pages only', () => {
   assert.equal(isNegotiablePath('/'), true);
   assert.equal(isNegotiablePath('/work'), true);
-  assert.equal(isNegotiablePath('/stuff/coding-explorations'), true);
+  assert.equal(isNegotiablePath('/stuff/projects'), true);
   assert.equal(isNegotiablePath('/nope'), true);
 });
 

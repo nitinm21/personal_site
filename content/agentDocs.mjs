@@ -34,7 +34,7 @@ export const MARKDOWN_ROUTES = PAGE_ROUTES;
 export const HOME_SUMMARY_PARAGRAPHS = [
   `${PERSON.name} builds AI products at GoodPower in Seattle, Washington, where he works as both product manager and engineer. He started his career as a software engineer at the Institute of Product Leadership, moved into product management at SurveySparrow, interned as a product manager at Aeropay, and holds a Master of Science in Artificial Intelligence from the Illinois Institute of Technology.`,
   `At SurveySparrow he built an AI-powered survey generator that used large language models to turn a stated goal into a ready-to-send survey, cutting survey creation time by 40% and lifting free-to-paid conversion by 5%. He also moved the product onto consumption-based pricing, which raised net retention 16% and grew expansion revenue 18% within four months. Earlier, as a software engineer, he cut web application load times by 40% and shipped 40+ programmatically-SEO'd pages that increased organic registrations 45%.`,
-  `This site is where that work lives. Work & experience has the role-by-role history and education. Coding explorations is a gallery of shipped side projects, including Domino (a coding agent that joins your meetings and writes an implementation plan), an open model post-trained on his own sent mail so it drafts email in his voice, the PM Archetype Finder quiz, a Bad Bunny lyrics translator, and Kalshi Wrapped. In the wild collects conference talks and product-management fireside chats with leaders from Amazon, Microsoft, AT&T, and Motorola Solutions. Blog is his writing on product thinking and building with AI, and Behind the scenes has short videos on how he builds things.`,
+  `This site is where that work lives. Work & experience has the role-by-role history and education. Projects is a gallery of shipped side projects, including Domino (a coding agent that joins your meetings and writes an implementation plan), an open model post-trained on his own sent mail so it drafts email in his voice, the PM Archetype Finder quiz, a Bad Bunny lyrics translator, and Kalshi Wrapped. In the wild collects conference talks and product-management fireside chats with leaders from Amazon, Microsoft, AT&T, and Motorola Solutions. Blog is his writing on product thinking and building with AI, and Behind the scenes has short videos on how he builds things.`,
   `Every page here is also available as Markdown for agents: request any URL with an "Accept: text/markdown" header, or append ".md" to its path. There is a curated index at /llms.txt, the whole site in one file at /llms-full.txt, a structured profile at /api/profile, and an OpenAPI 3.1 description of both at /openapi.json.`,
   `Reach him at ${PERSON.email}, or via ${SOCIAL_PROFILES.map((profile) => `${profile.name} (${profile.url})`).join(', ')}.`,
 ];
@@ -43,7 +43,7 @@ export const HOME_SUMMARY_PARAGRAPHS = [
 export const RECOVERY_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'Work & experience', href: '/work' },
-  { label: 'Coding explorations', href: '/stuff/coding-explorations' },
+  { label: 'Projects', href: '/stuff/projects' },
   { label: 'In the wild', href: '/stuff/in-the-wild' },
   { label: 'Blog', href: '/stuff/blog' },
   { label: 'Behind the scenes', href: '/behind-the-scenes' },
@@ -150,7 +150,7 @@ function renderWork() {
 
 function renderProjects() {
   const lines = [
-    '# Coding explorations - Nitin Murali',
+    '# Projects - Nitin Murali',
     '',
     `> Side projects and demos ${PERSON.name} has shipped. Most are live; several are open source.`,
     '',
@@ -162,7 +162,7 @@ function renderProjects() {
     lines.push('');
   }
 
-  lines.push(siteNavSection(), docFooter('/stuff/coding-explorations'));
+  lines.push(siteNavSection(), docFooter('/stuff/projects'));
   return lines.join('\n');
 }
 
@@ -292,7 +292,7 @@ export function buildMarkdownDoc(route, options = {}) {
   const renderers = {
     '/': renderHome,
     '/work': renderWork,
-    '/stuff/coding-explorations': renderProjects,
+    '/stuff/projects': renderProjects,
     '/stuff/in-the-wild': renderInTheWild,
     '/stuff/blog': () => renderBlog(options.posts ?? []),
     '/behind-the-scenes': renderBehindTheScenes,

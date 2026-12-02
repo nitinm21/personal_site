@@ -49,8 +49,8 @@ export const PAGES = [
     changeFrequency: 'monthly',
   },
   {
-    route: '/stuff/coding-explorations',
-    title: 'Coding explorations',
+    route: '/stuff/projects',
+    title: 'Projects',
     description:
       'Side projects and demos Nitin Murali has shipped, from AI agents to interactive product concepts.',
     priority: 0.8,
@@ -92,12 +92,12 @@ export const PAGE_ROUTES = PAGES.map((page) => page.route);
 
 /**
  * Routes that exist but resolve to another page. `/stuff` redirects to the
- * coding-explorations gallery, so its markdown representation should too
+ * projects gallery, so its markdown representation should too
  * rather than 404-ing an agent that guessed the shorter URL.
  * @type {Record<string, string>}
  */
 export const ROUTE_ALIASES = {
-  '/stuff': '/stuff/coding-explorations',
+  '/stuff': '/stuff/projects',
 };
 
 /**

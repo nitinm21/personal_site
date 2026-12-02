@@ -22,7 +22,7 @@ interface Project {
   coverflowReflectionPosition?: string;
 }
 
-export default function CodingExplorations() {
+export default function Projects() {
   const { viewMode } = useViewMode();
   const [activeIndex, setActiveIndex] = useState(0);
   const coverflowStageRef = useRef<HTMLDivElement>(null);

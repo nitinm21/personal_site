@@ -16,6 +16,23 @@
 
 const nextConfig = {
   reactStrictMode: true,
+  // The projects gallery used to live at /stuff/coding-explorations. Config
+  // redirects run before middleware, so the old URL (and its Markdown twin)
+  // redirects before content negotiation can rewrite it or answer 406.
+  async redirects() {
+    return [
+      {
+        source: '/stuff/coding-explorations',
+        destination: '/stuff/projects',
+        permanent: true,
+      },
+      {
+        source: '/stuff/coding-explorations.md',
+        destination: '/stuff/projects.md',
+        permanent: true,
+      },
+    ]
+  },
   async headers() {
     return [
       {

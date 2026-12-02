@@ -14,7 +14,7 @@ const navItems = [
 ];
 
 const stuffSubItems = [
-  { href: '/stuff/coding-explorations', label: 'Coding explorations' },
+  { href: '/stuff/projects', label: 'Projects' },
   { href: '/stuff/in-the-wild', label: 'In the wild' },
   { href: '/stuff/blog', label: 'Blog' },
 ];

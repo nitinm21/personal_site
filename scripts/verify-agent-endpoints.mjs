@@ -351,9 +351,32 @@ await check('/stuff still redirects to the projects gallery', async () => {
   const { response } = await fetchUrl('/stuff');
   assert([307, 308].includes(response.status), `expected a redirect, got ${response.status}`);
   const location = response.headers.get('location') ?? '';
-  assert(location.endsWith('/stuff/coding-explorations'), `redirects to "${location}"`);
+  assert(location.endsWith('/stuff/projects'), `redirects to "${location}"`);
   return `${response.status} -> ${location}`;
 });
+
+// The gallery moved from /stuff/coding-explorations; old links must keep working.
+for (const [from, to, headers] of [
+  ['/stuff/coding-explorations', '/stuff/projects', {}],
+  ['/stuff/coding-explorations/', '/stuff/projects', {}],
+  ['/stuff/coding-explorations.md', '/stuff/projects.md', {}],
+  ['/stuff/coding-explorations', '/stuff/projects', { Accept: 'text/markdown' }],
+]) {
+  const label = headers.Accept ? `${from} (Accept: ${headers.Accept})` : from;
+  await check(`legacy ${label} permanently redirects to ${to}`, async () => {
+    let path = from;
+    let response;
+    // A trailing slash is normalised first, so allow one extra hop.
+    for (let hop = 0; hop < 2; hop += 1) {
+      ({ response } = await fetchUrl(path, headers));
+      assert(response.status === 308, `expected 308 from ${path}, got ${response.status}`);
+      path = new URL(response.headers.get('location') ?? '', baseUrl).pathname;
+      if (path === to) break;
+    }
+    assert(path === to, `ended at "${path}"`);
+    return `308 -> ${path}`;
+  });
+}
 
 const failures = results.filter((result) => result.status === 'FAIL');
 const warnings = results.filter((result) => result.status === 'WARN');

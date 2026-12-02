@@ -48,7 +48,7 @@ export default function HomeHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
         >
-          <Link href="/stuff/coding-explorations" className={styles.cta}>
+          <Link href="/stuff/projects" className={styles.cta}>
             <span>See my projects</span>
             <span className={styles.ctaArrow} aria-hidden="true">→</span>
           </Link>
